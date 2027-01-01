@@ -1,0 +1,606 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category><text>$module$/top/IoT adaptive learning</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L1-1 Meaning of IoT</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What does IoT stand for?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>IoT stands for Internet of Things: physical objects connected to a network so that they can exchange data.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Internet of Things</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Integration of Technology</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Input of Terminals</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Internet of Telephones</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_1</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L1-2 Role of a sensor</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the main role of a sensor in an IoT system?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>A sensor detects a physical quantity and converts it into an electrical signal or data. Moving objects is the job of an actuator.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>To measure a physical quantity such as temperature and turn it into a signal</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>To receive an electrical signal and move an object</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>To keep the collected data for a long time</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>To show web pages to the user</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_1</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L1-3 Example of an actuator</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which of the following is an actuator?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>An actuator receives a signal and performs a physical action. The others are all sensors, which measure values.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>A motor that opens and closes a valve</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>A temperature sensor</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>A humidity sensor</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>A light sensor</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_1</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L1-4 Recognising an IoT device</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which of the following is the best example of an IoT device?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>An IoT device is connected to a network and exchanges data. An ordinary torch uses electricity but has no network connection.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>A thermostat connected to the internet and controlled from an app</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>A wall clock driven by a spring</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>An ordinary battery-powered torch</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>A paper attendance book</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_1</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L1-5 Short-range wireless</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which wireless technology does a smartwatch most commonly use to exchange data with a nearby smartphone?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Bluetooth, especially Bluetooth Low Energy (BLE), communicates over short distances with little power, so it is widely used in wearables.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Bluetooth</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Satellite communication</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>AM radio</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Infrared remote control signals</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_1</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L1-6 Changing default passwords</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the main reason to change the default password of a new IP camera right away?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Default passwords are often published in manuals or online. Malware such as Mirai spread by using them.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Default passwords are widely known, so anyone can try to log in</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The picture quality is lower until it is changed</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The default password uses more power</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The camera does not turn on until it is changed</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_1</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L2-1 Role of a gateway</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the main role of an IoT gateway?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>A gateway relays data and translates protocols between local networks such as Zigbee or BLE and the internet (IP).</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>To link devices that use different communication methods to the internet</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>To physically improve the accuracy of sensors</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>To charge batteries wirelessly</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>To protect the outer case of devices</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_2</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L2-2 MQTT communication model</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which communication model does MQTT use?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>In MQTT, a publisher sends a message to a topic and the broker delivers it to the clients subscribed to that topic.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Publish/subscribe</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Request/response only</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Token ring</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Direct file sharing between devices</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_2</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L2-3 Arduino and Raspberry Pi</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which statement about the Arduino Uno and the Raspberry Pi 4 is correct?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>The Arduino Uno is a microcontroller board that normally runs a single program directly. The Raspberry Pi 4 is a small computer that runs an operating system.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>The Raspberry Pi 4 can run an operating system such as Linux</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The Arduino Uno runs a desktop operating system by default</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The Raspberry Pi 4 has no processor</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Sensors cannot be connected to the Arduino Uno</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_2</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L2-4 Three-layer IoT architecture</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In the three-layer IoT architecture (perception, network, application), which layer do sensors belong to?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>The perception layer collects information with devices such as sensors. The network layer carries the data and the application layer provides services to users.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Perception layer</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Network layer</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Application layer</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>None of the layers</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_2</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L2-5 Edge computing</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which statement best describes edge computing?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Edge computing processes data near its source, for example on the device or gateway, which reduces delay and the amount of data sent.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Data is processed close to where it is produced</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>All data is processed only in a central cloud</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Data is printed on paper and stored</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>All unprocessed data is deleted</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_2</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L2-6 OTA updates</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is an OTA (over-the-air) update of an IoT device?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>With OTA updates, security holes and bugs can be fixed on many devices without visiting them.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Updating the firmware remotely over a wireless network</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Sending the device to the factory to replace parts</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Adjusting the direction of the antenna by hand</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Measuring the humidity of the air</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_2</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L3-1 MQTT QoS 1</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What delivery guarantee does MQTT QoS 1 give?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>QoS 0 is at most once, QoS 1 at least once and QoS 2 exactly once. With QoS 1 a message may be sent again if no acknowledgement (PUBACK) arrives, which causes duplicates.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>At least once; duplicates are possible</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>At most once; messages may be lost</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Exactly once; there are no duplicates</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>No delivery guarantee, but the order is always kept</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_3</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L3-2 When to use LoRaWAN</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For which of these situations is LoRaWAN most suitable?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>LoRaWAN covers long distances with little power, but its data rate is low. It does not suit video, music or very low-latency control.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>A battery-powered soil sensor on a farm several kilometres away that sends a few bytes every hour</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>A camera streaming live 4K video in an office</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Wireless earphones playing high-quality music at a desk</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>A robot arm that must respond within one millisecond</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_3</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L3-3 Transport used by CoAP</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which transport protocol does CoAP (RFC 7252) use by default?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>CoAP was designed for constrained devices and runs over lightweight UDP. Confirmable messages are used when reliability is needed.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>UDP</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>TCP</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>ICMP</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>ARP</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_3</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L3-4 Converting an ADC reading</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A 10-bit ADC with a 5 V reference returns the value 512. What is the approximate input voltage?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>A 10-bit ADC has 1024 steps, from 0 to 1023. 512 ÷ 1024 × 5 V = 2.5 V.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>2.5 V</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>0.5 V</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>1.25 V</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>5.0 V</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_3</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L3-5 MQTT Last Will</text></name>
+    <questiontext format="html"><text><![CDATA[<p>When is an MQTT Last Will and Testament message published?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>The client registers the message when it connects. If the connection is lost unexpectedly, the broker publishes it on the client's behalf, so others learn that the device is offline.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>The broker publishes it when the client's connection is lost unexpectedly</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>It is published each time the client first connects</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>It is published when the client sends a normal DISCONNECT</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>It is published each time a subscriber subscribes to a topic</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_3</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L3-6 Deep sleep</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Why is deep sleep used in a battery-powered sensor node that measures once every 10 minutes?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>The node is idle most of the time, so lowering the idle current greatly reduces the average current.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>To cut the current drawn between measurements and extend battery life</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>To increase the resolution of the measurements</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>To extend the range of the wireless link</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>To increase the amount of memory</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_3</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L4-1 Battery life calculation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A sensor node with a 2000 mAh battery draws 80 mA for 10 seconds every hour and 0.01 mA the rest of the time. What is its approximate theoretical battery life?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>The average current is 80 × 10 ÷ 3600 + 0.01 ≈ 0.232 mA. 2000 ÷ 0.232 ≈ 8,610 hours, or about 359 days. Real battery life is shorter because of self-discharge and temperature.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>About 359 days</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>About 1 day</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>About 30 days</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>About 8,300 days</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_4</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L4-2 MQTT topic wildcards</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which topic matches the subscription filter home/+/temperature?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>The + wildcard stands for exactly one level. To match several levels, use # at the end of the filter.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>home/kitchen/temperature</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>home/temperature</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>home/floor1/kitchen/temperature</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>home/kitchen/temperature/max</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_4</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L4-3 MQTT retained messages</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A temperature sensor publishes once an hour. How can a newly connected dashboard get the latest value at once, without waiting for the next message?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>The broker stores the last retained message of each topic and sends it immediately to new subscribers.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>The sensor publishes with the retain flag set</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The dashboard uses a shorter keep alive interval</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The sensor publishes with QoS 0</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The dashboard uses a different client ID each time</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_4</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L4-4 Mutual TLS</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What does mutual TLS (mTLS) between an IoT device and a server add to ordinary TLS with server authentication?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Ordinary TLS already encrypts the traffic and lets the device authenticate the server. With mTLS the server also authenticates the device, which keeps out unauthorised devices.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>The server also checks the device's certificate to verify its identity</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The communication becomes encrypted for the first time</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Certificates are no longer needed</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Firmware bugs on the device are fixed automatically</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_4</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L4-5 Zigbee mesh network</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the main effect of adding a mains-powered smart plug (a router) in the middle of a Zigbee mesh network?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Zigbee routers relay messages for other devices. Coverage grows, and if one route fails another can be used. Battery-powered end devices normally do not relay.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>It relays messages, which improves coverage and the reliability of routes</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>All devices reach the data rate of Wi-Fi</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Separate networks merge automatically without a coordinator</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Battery-powered devices connect directly to the internet</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_4</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L4-6 Moving average filter</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A moving average filter is applied to noisy sensor readings. What happens when the window grows from 5 to 50 samples?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>More samples cancel out more random noise, but older values have more influence, so real changes show up later.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Noise is reduced further, but the output reacts more slowly to real changes</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Noise increases and the output reacts faster</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Noise is reduced and the output also reacts faster</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Nothing changes in the output</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_4</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L5-1 Handling duplicate messages</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A sensor on a production line sends a “+1” message with MQTT QoS 1 for each product. Because of retransmissions, the count is too high. What is the best way to solve this without losing messages?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>QoS 1 can deliver duplicates, so processing at the receiver should be idempotent. QoS 0 avoids retransmissions, but messages can be lost.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Put a unique ID in each message and have the receiver ignore IDs it has already processed</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Lower the QoS to 0</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Set the retain flag</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Increase the keep alive interval</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_5</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L5-2 Firmware rollback attack</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A device installs only firmware with a valid signature from the manufacturer. An attacker tries to install an old official firmware that has a known vulnerability. What is the most effective defence?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>The old firmware has a genuine signature, so it passes the signature check. Key length, HTTPS and checksums do not detect that it is outdated; an anti-rollback counter is needed.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Store a version counter that cannot be decreased and reject lower versions</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Use a longer key for the firmware signature</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Download the firmware over HTTPS</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Check the checksum (CRC) of the firmware file</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_5</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L5-3 LoRa spreading factor</text></name>
+    <questiontext format="html"><text><![CDATA[<p>With the same bandwidth and payload, what happens when the LoRa spreading factor (SF) is raised from 7 to 12?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>A higher SF makes symbols longer, so weaker signals can be received. In return the data rate falls and airtime grows, which uses more energy and occupies the channel for longer.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Sensitivity and range improve, but airtime and energy per transmission increase</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Airtime becomes shorter and range also increases</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The data rate becomes higher and sensitivity gets worse</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Airtime stays the same and only energy use falls</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_5</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L5-4 Mass reconnection</text></name>
+    <questiontext format="html"><text><![CDATA[<p>When a broker recovers from an outage, 100,000 devices reconnect at the same moment and the broker fails again. What is the best measure on the device side?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Exponential backoff reduces the number of retries, and jitter stops them from arriving at the same moment. With a fixed interval the load arrives in regular bursts.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Increase the retry interval exponentially and add a random delay (jitter)</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Have every device retry exactly every 30 seconds</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Retry without pause until connected</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Set the keep alive interval of every device to 1 second</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_5</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L5-5 Clock drift and synchronisation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The clock of a sensor node drifts by at most ±20 ppm from the reference time. At least how often must it be synchronised to keep the error within 1 second? (Assume the error is 0 right after synchronisation.)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>20 ppm means a drift of at most 20 microseconds per second. 1 ÷ (20 × 10⁻⁶) = 50,000 seconds, or about 13.9 hours.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>About every 13.9 hours</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>About every 1.4 hours</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>About every 50 minutes</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>About every 5.8 days</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_5</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L5-6 Dividing work between edge and cloud</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A machine must stop within 50 ms when abnormal vibration is detected. The round trip to the cloud takes 120 ms on average and the link sometimes fails. Long-term data from several factories should also be used to improve a failure prediction model. Which design fits best?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>The round trip alone takes longer than 50 ms, so the stop decision must be made at the edge. Training on data from several factories suits the cloud. QoS 2 exchanges more messages, so it does not reduce delay.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>Your answer is correct.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>Your answer is incorrect.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>The edge decides when to stop; the cloud trains the model on the collected data and deploys it to the edge</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The cloud makes all decisions and trains the model; the edge only sends data</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Each edge makes all decisions and trains its own model; no data is shared</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The cloud decides when to stop, using QoS 2 to reduce the delay</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_5</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+</quiz>

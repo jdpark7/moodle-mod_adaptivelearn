@@ -1,0 +1,606 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category><text>$module$/top/IoT 적응형 학습</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L1-1 IoT의 의미</text></name>
+    <questiontext format="html"><text><![CDATA[<p>IoT는 무엇의 약자인가요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>IoT는 Internet of Things(사물인터넷)의 약자로, 사물이 네트워크에 연결되어 데이터를 주고받는 기술을 뜻합니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Internet of Things</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Integration of Technology</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Input of Terminals</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Internet of Telephones</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_1</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L1-2 센서의 역할</text></name>
+    <questiontext format="html"><text><![CDATA[<p>IoT 시스템에서 센서의 주된 역할은 무엇인가요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>센서는 주변의 물리량을 감지해 전기 신호나 데이터로 바꿉니다. 물체를 움직이는 것은 액추에이터입니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>온도나 빛 같은 물리량을 측정해 신호로 바꾼다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>전기 신호를 받아 물체를 움직인다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>수집한 데이터를 장기간 보관한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>사용자에게 웹 화면을 보여준다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_1</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L1-3 액추에이터의 예</text></name>
+    <questiontext format="html"><text><![CDATA[<p>다음 중 액추에이터에 해당하는 것은 무엇인가요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>액추에이터는 신호를 받아 실제 동작을 수행하는 장치입니다. 나머지는 모두 값을 측정하는 센서입니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>밸브를 여닫는 모터</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>온도 센서</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>습도 센서</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>조도 센서</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_1</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L1-4 IoT 기기 고르기</text></name>
+    <questiontext format="html"><text><![CDATA[<p>다음 중 IoT 기기의 예로 가장 알맞은 것은 무엇인가요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>IoT 기기는 네트워크에 연결되어 데이터를 주고받습니다. 일반 손전등은 전기를 쓰지만 네트워크에 연결되지 않습니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>인터넷에 연결되어 앱으로 조절하는 온도 조절기</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>태엽으로 움직이는 벽시계</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>건전지로 켜는 일반 손전등</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>종이로 된 출석부</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_1</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L1-5 근거리 무선 통신</text></name>
+    <questiontext format="html"><text><![CDATA[<p>스마트 워치가 바로 옆의 스마트폰과 데이터를 주고받을 때 가장 흔히 쓰는 무선 기술은 무엇인가요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>블루투스, 특히 저전력 블루투스(BLE)는 가까운 거리에서 적은 전력으로 통신할 수 있어 웨어러블 기기에 널리 쓰입니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>블루투스</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>위성 통신</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>AM 라디오</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>적외선 리모컨 신호</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_1</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L1-6 기본 비밀번호 변경</text></name>
+    <questiontext format="html"><text><![CDATA[<p>새로 산 IP 카메라의 기본 비밀번호를 바로 바꿔야 하는 가장 큰 이유는 무엇인가요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>제품의 기본 비밀번호는 설명서나 인터넷에 공개된 경우가 많습니다. Mirai 같은 악성코드도 기본 비밀번호를 이용해 퍼졌습니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>기본 비밀번호는 널리 알려져 있어 누구나 접속을 시도할 수 있다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>바꾸지 않으면 영상의 화질이 낮아진다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>기본 비밀번호는 전력을 더 많이 쓴다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>바꾸지 않으면 전원이 켜지지 않는다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_1</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L2-1 게이트웨이의 역할</text></name>
+    <questiontext format="html"><text><![CDATA[<p>IoT 게이트웨이의 주된 역할은 무엇인가요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>게이트웨이는 Zigbee나 BLE 같은 근거리 통신과 인터넷(IP) 사이에서 데이터를 중계하고 프로토콜을 변환합니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>서로 다른 통신 방식을 쓰는 기기와 인터넷을 이어준다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>센서의 측정 정확도를 물리적으로 높인다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>배터리를 무선으로 충전한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>기기의 외부 케이스를 보호한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_2</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L2-2 MQTT 통신 모델</text></name>
+    <questiontext format="html"><text><![CDATA[<p>MQTT는 어떤 통신 모델을 사용하나요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>MQTT에서는 발행자가 토픽으로 메시지를 보내고, 브로커가 그 토픽을 구독한 클라이언트에게 전달합니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>발행/구독(publish/subscribe)</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>요청/응답(request/response)만 사용</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>토큰 링(token ring)</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>기기 간 직접 파일 공유</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_2</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L2-3 아두이노와 라즈베리 파이</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Arduino Uno와 Raspberry Pi 4의 차이를 바르게 설명한 것은 무엇인가요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Arduino Uno는 마이크로컨트롤러 보드라 보통 하나의 프로그램을 직접 실행합니다. Raspberry Pi 4는 운영체제를 실행하는 소형 컴퓨터입니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Raspberry Pi 4는 리눅스 같은 운영체제를 실행할 수 있다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Arduino Uno는 데스크톱용 운영체제를 기본으로 실행한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Raspberry Pi 4에는 프로세서가 없다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Arduino Uno에는 센서를 연결할 수 없다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_2</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L2-4 IoT 3계층 구조</text></name>
+    <questiontext format="html"><text><![CDATA[<p>IoT를 인식, 네트워크, 응용의 3계층으로 나눌 때 센서는 어느 계층에 속하나요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>인식 계층은 센서 등으로 주변 정보를 수집합니다. 네트워크 계층은 데이터를 전달하고, 응용 계층은 사용자에게 서비스를 제공합니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>인식 계층</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>네트워크 계층</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>응용 계층</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>어느 계층에도 속하지 않는다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_2</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L2-5 엣지 컴퓨팅</text></name>
+    <questiontext format="html"><text><![CDATA[<p>엣지 컴퓨팅을 가장 잘 설명한 것은 무엇인가요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>엣지 컴퓨팅은 기기나 게이트웨이 등 데이터 발생 지점 가까이에서 처리해 지연 시간과 전송량을 줄입니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>데이터를 만들어진 곳 가까이에서 처리한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>모든 데이터를 중앙 클라우드에서만 처리한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>데이터를 종이로 출력해 보관한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>처리하지 않은 데이터를 모두 삭제한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_2</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L2-6 OTA 업데이트</text></name>
+    <questiontext format="html"><text><![CDATA[<p>IoT 기기의 OTA(Over-The-Air) 업데이트란 무엇인가요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>OTA 업데이트를 이용하면 현장에 가지 않고도 많은 기기의 보안 취약점과 오류를 고칠 수 있습니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>무선 네트워크를 통해 원격으로 펌웨어를 갱신하는 것</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>기기를 공장으로 보내 부품을 교체하는 것</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>안테나의 방향을 손으로 조정하는 것</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>공기 중의 습도를 측정하는 것</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_2</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L3-1 MQTT QoS 1</text></name>
+    <questiontext format="html"><text><![CDATA[<p>MQTT의 QoS 1은 메시지 전달을 어떻게 보장하나요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>QoS 0은 최대 한 번, QoS 1은 최소 한 번, QoS 2는 정확히 한 번입니다. QoS 1은 확인 응답(PUBACK)을 받지 못하면 다시 보낼 수 있어 중복이 생깁니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>최소 한 번 전달하며, 중복될 수 있다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>최대 한 번 전달하며, 유실될 수 있다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>정확히 한 번 전달하며, 중복되지 않는다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>전달을 보장하지 않지만 순서는 항상 보장한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_3</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L3-2 LoRaWAN의 용도</text></name>
+    <questiontext format="html"><text><![CDATA[<p>다음 중 LoRaWAN이 가장 적합한 상황은 무엇인가요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>LoRaWAN은 먼 거리를 적은 전력으로 통신하지만 전송 속도가 낮습니다. 영상, 음악, 초저지연 제어에는 맞지 않습니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>수 km 떨어진 농장에서 배터리로 동작하며 한 시간마다 몇 바이트를 보내는 토양 센서</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>사무실에서 4K 영상을 실시간으로 전송하는 카메라</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>책상 위에서 고음질 음악을 재생하는 무선 이어폰</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>1밀리초 안에 응답해야 하는 로봇 팔 제어</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_3</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L3-3 CoAP의 전송 계층</text></name>
+    <questiontext format="html"><text><![CDATA[<p>CoAP(RFC 7252)가 기본으로 사용하는 전송 계층 프로토콜은 무엇인가요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>CoAP는 자원이 제한된 기기를 위해 가벼운 UDP 위에서 동작하도록 설계되었습니다. 신뢰성이 필요하면 확인형(Confirmable) 메시지를 사용합니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>UDP</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>TCP</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>ICMP</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>ARP</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_3</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L3-4 ADC 값을 전압으로 변환</text></name>
+    <questiontext format="html"><text><![CDATA[<p>기준 전압이 5 V인 10비트 ADC에서 값 512를 읽었습니다. 입력 전압은 약 얼마인가요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>10비트 ADC는 0~1023의 1024단계로 값을 나타냅니다. 512 ÷ 1024 × 5 V = 2.5 V입니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>2.5 V</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>0.5 V</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>1.25 V</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>5.0 V</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_3</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L3-5 MQTT 유언 메시지</text></name>
+    <questiontext format="html"><text><![CDATA[<p>MQTT의 유언 메시지(Last Will and Testament)는 언제 발행되나요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>클라이언트는 연결할 때 유언 메시지를 등록해 둡니다. 연결이 비정상적으로 끊기면 브로커가 대신 발행하므로 기기의 오프라인 상태를 알릴 수 있습니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>클라이언트의 연결이 비정상적으로 끊겼을 때 브로커가 발행한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>클라이언트가 처음 연결할 때마다 발행한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>클라이언트가 정상적으로 DISCONNECT를 보냈을 때 발행한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>구독자가 토픽을 구독할 때마다 발행한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_3</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L3-6 딥 슬립</text></name>
+    <questiontext format="html"><text><![CDATA[<p>10분마다 한 번 측정하는 배터리 센서 노드에 딥 슬립(deep sleep)을 적용하는 주된 이유는 무엇인가요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>대부분의 시간이 대기 시간이므로 대기 전류를 줄이면 평균 소비 전류가 크게 낮아집니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>측정하지 않는 동안의 소비 전류를 줄여 배터리 수명을 늘리려고</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>측정값의 해상도를 높이려고</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>무선 통신의 도달 거리를 늘리려고</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>메모리 용량을 늘리려고</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_3</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L4-1 배터리 수명 계산</text></name>
+    <questiontext format="html"><text><![CDATA[<p>2000 mAh 배터리를 쓰는 센서 노드가 한 시간마다 10초 동안 80 mA를 쓰고, 나머지 시간에는 0.01 mA를 씁니다. 이론적인 배터리 수명은 약 얼마인가요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>평균 전류는 80 × 10 ÷ 3600 + 0.01 ≈ 0.232 mA입니다. 2000 ÷ 0.232 ≈ 8,610시간이므로 약 359일입니다. 실제 수명은 자가 방전과 온도 때문에 더 짧습니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>약 359일</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>약 1일</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>약 30일</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>약 8,300일</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_4</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L4-2 MQTT 토픽 와일드카드</text></name>
+    <questiontext format="html"><text><![CDATA[<p>구독 필터 home/+/temperature와 일치하는 토픽은 무엇인가요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>+는 정확히 한 단계를 대신합니다. 여러 단계를 대신하려면 필터의 마지막에 #을 사용합니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>home/kitchen/temperature</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>home/temperature</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>home/floor1/kitchen/temperature</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>home/kitchen/temperature/max</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_4</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L4-3 MQTT 보존 메시지</text></name>
+    <questiontext format="html"><text><![CDATA[<p>온도 센서가 한 시간마다 값을 발행합니다. 새로 접속한 대시보드가 다음 발행을 기다리지 않고 최근 값을 바로 받게 하려면 어떻게 해야 하나요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>브로커는 토픽마다 마지막 보존(retained) 메시지를 저장했다가 새 구독자에게 바로 보냅니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>센서가 retain 플래그를 켜고 발행한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>대시보드의 keep alive 간격을 줄인다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>센서가 QoS 0으로 발행한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>대시보드가 매번 다른 클라이언트 ID를 사용한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_4</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L4-4 상호 TLS 인증</text></name>
+    <questiontext format="html"><text><![CDATA[<p>IoT 기기와 서버의 통신에 상호 TLS(mTLS)를 쓰면 일반적인 서버 인증 TLS에 비해 무엇이 추가되나요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>일반적인 TLS에서도 통신은 암호화되고 기기가 서버를 인증합니다. mTLS에서는 서버도 기기를 인증하므로 허가되지 않은 기기의 접속을 막을 수 있습니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>서버도 기기의 인증서를 확인해 기기의 신원을 검증한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>통신 내용이 비로소 암호화된다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>인증서가 더 이상 필요 없어진다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>기기의 펌웨어 오류가 자동으로 수정된다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_4</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L4-5 Zigbee 메시 네트워크</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Zigbee 메시 네트워크에서 상시 전원을 쓰는 스마트 플러그(라우터)를 중간에 추가하면 주로 어떤 효과가 있나요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Zigbee 라우터는 다른 기기의 메시지를 중계합니다. 범위가 넓어지고, 한 경로가 끊겨도 다른 경로를 쓸 수 있습니다. 배터리로 동작하는 종단 기기는 보통 중계하지 않습니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>메시지를 중계해 통신 범위와 경로의 안정성이 좋아진다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>모든 기기의 전송 속도가 Wi-Fi 수준으로 빨라진다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>코디네이터 없이 새 네트워크가 자동으로 합쳐진다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>배터리 기기가 인터넷에 직접 연결된다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_4</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L4-6 이동 평균 필터</text></name>
+    <questiontext format="html"><text><![CDATA[<p>잡음이 있는 센서 값에 이동 평균 필터를 적용했습니다. 평균을 내는 표본 수를 5개에서 50개로 늘리면 어떻게 되나요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>표본이 많을수록 무작위 잡음이 상쇄되지만, 오래된 값의 영향이 커져 실제 변화를 늦게 반영합니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>잡음은 더 줄지만 실제 변화에 늦게 반응한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>잡음이 더 커지고 반응도 빨라진다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>잡음이 줄고 반응도 빨라진다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>결과에 아무런 변화가 없다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_4</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L5-1 중복 메시지 처리</text></name>
+    <questiontext format="html"><text><![CDATA[<p>생산 라인의 센서가 제품이 지날 때마다 MQTT QoS 1로 “+1” 메시지를 보냅니다. 재전송 때문에 수량이 실제보다 많이 집계됩니다. 유실 없이 이 문제를 해결하는 가장 좋은 방법은 무엇인가요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>QoS 1에서는 중복이 생길 수 있으므로 수신 측 처리를 멱등(idempotent)하게 만들어야 합니다. QoS 0은 중복을 줄이지만 메시지가 유실될 수 있습니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>메시지마다 고유 ID를 넣고, 수신 측에서 이미 처리한 ID를 무시한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>QoS를 0으로 낮춘다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>retain 플래그를 켠다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>keep alive 간격을 늘린다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_5</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L5-2 펌웨어 롤백 공격</text></name>
+    <questiontext format="html"><text><![CDATA[<p>어떤 기기는 제조사의 서명이 유효한 펌웨어만 설치합니다. 공격자가 취약점이 있는 예전 정식 펌웨어를 설치하려고 합니다. 이 공격을 막는 데 가장 효과적인 방법은 무엇인가요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>예전 펌웨어도 정식 서명이 있으므로 서명 검사를 통과합니다. 키 길이, HTTPS, 체크섬으로는 버전이 오래된 것을 막지 못하며, 롤백 방지(anti-rollback) 카운터가 필요합니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>줄일 수 없는 버전 카운터를 기기에 저장하고 더 낮은 버전을 거부한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>펌웨어 서명에 더 긴 키를 사용한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>펌웨어를 HTTPS로 내려받는다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>펌웨어 파일의 체크섬(CRC)을 확인한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_5</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L5-3 LoRa 확산 계수</text></name>
+    <questiontext format="html"><text><![CDATA[<p>대역폭과 페이로드가 같을 때 LoRa의 확산 계수(SF)를 7에서 12로 높이면 어떻게 되나요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>SF가 높을수록 심볼이 길어져 약한 신호도 수신할 수 있습니다. 대신 전송 속도가 낮아지고 전송 시간이 길어져 에너지를 더 쓰며, 채널 점유 시간도 늘어납니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>수신 감도가 좋아져 도달 거리가 늘지만, 전송 시간과 전송당 소비 에너지가 늘어난다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>전송 시간이 짧아지고 도달 거리도 늘어난다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>데이터 전송 속도가 빨라지고 수신 감도는 나빠진다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>전송 시간은 그대로이고 소비 에너지만 줄어든다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_5</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L5-4 대규모 재접속</text></name>
+    <questiontext format="html"><text><![CDATA[<p>브로커 장애가 복구되자 기기 10만 대가 동시에 재접속을 시도해 브로커가 다시 멈췄습니다. 기기 쪽에서 적용할 가장 좋은 대책은 무엇인가요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>지수 백오프는 재시도 횟수를 줄이고, 무작위 지연은 요청이 같은 순간에 몰리지 않게 합니다. 고정 간격으로 재시도하면 부하가 주기적으로 몰립니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>재시도 간격을 지수적으로 늘리고 무작위 지연(jitter)을 더한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>모든 기기가 정확히 30초마다 재시도한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>연결될 때까지 쉬지 않고 재시도한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>keep alive 간격을 모두 1초로 맞춘다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_5</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L5-5 시계 오차와 동기화 주기</text></name>
+    <questiontext format="html"><text><![CDATA[<p>센서 노드의 시계는 기준 시각에 비해 최대 ±20 ppm의 오차로 어긋납니다. 오차를 항상 1초 이내로 유지하려면 적어도 얼마마다 시각을 동기화해야 하나요? (동기화 직후의 오차는 0으로 봅니다.)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>20 ppm은 1초에 최대 20마이크로초씩 어긋난다는 뜻입니다. 1 ÷ (20 × 10⁻⁶) = 50,000초이므로 약 13.9시간입니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>약 13.9시간</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>약 1.4시간</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>약 50분</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>약 5.8일</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_5</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+  <question type="multichoice">
+    <name><text>IoT L5-6 엣지와 클라우드의 역할 분담</text></name>
+    <questiontext format="html"><text><![CDATA[<p>공장 설비는 이상 진동을 감지하면 50 ms 안에 멈춰야 합니다. 클라우드까지의 왕복 지연은 평균 120 ms이고 가끔 연결이 끊깁니다. 여러 공장의 장기 데이터로 고장 예측 모델도 개선하려고 합니다. 가장 알맞은 구조는 무엇인가요?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>왕복 지연만으로 50 ms를 넘으므로 정지 판단은 엣지에서 해야 합니다. 여러 공장의 데이터를 활용하는 학습은 클라우드가 알맞습니다. QoS 2는 주고받는 메시지가 늘어 지연을 줄이지 못합니다.</p>]]></text></generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0.3333333</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <showstandardinstruction>0</showstandardinstruction>
+    <correctfeedback format="html"><text><![CDATA[<p>정답입니다.</p>]]></text></correctfeedback>
+    <partiallycorrectfeedback format="html"><text></text></partiallycorrectfeedback>
+    <incorrectfeedback format="html"><text><![CDATA[<p>오답입니다.</p>]]></text></incorrectfeedback>
+    <answer fraction="100" format="html"><text><![CDATA[<p>정지 판단은 엣지에서 하고, 클라우드에서는 모은 데이터로 모델을 학습해 엣지에 배포한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>모든 판단과 학습을 클라우드에서 하고, 엣지는 데이터만 전송한다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>모든 판단과 학습을 각 엣지에서 따로 하고, 데이터는 공유하지 않는다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>클라우드에서 정지를 판단하되, QoS 2를 사용해 지연을 줄인다</p>]]></text><feedback format="html"><text></text></feedback></answer>
+    <tags><tag><text>level_5</text></tag><tag><text>IoT</text></tag></tags>
+  </question>
+</quiz>
